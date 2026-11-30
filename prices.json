@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T14:46:11+00:00",
+  "updated_at": "2026-11-30T17:47:58+00:00",
   "fx": {
-    "USD_EGP": 54.822326,
-    "USD_CNY": 6.674992
+    "USD_EGP": 54.686418,
+    "USD_CNY": 6.663913
   },
   "materials": [
     {
@@ -15,7 +15,7 @@
       "unit": "MT",
       "usd_per_ton": 880.0,
       "previous_usd_per_ton": 880.0,
-      "price_date": "2026-11-29",
+      "price_date": "2026-11-30",
       "delivery_period": "December 2026 arrival",
       "price_type": "Asia Contract Price",
       "source_name": "MEGlobal",
@@ -30,8 +30,8 @@
       "native_price": 7593.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1137.53,
-      "previous_usd_per_ton": 1138.22,
+      "usd_per_ton": 1139.42,
+      "previous_usd_per_ton": 1137.53,
       "price_date": "2026-11-29",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
@@ -47,8 +47,8 @@
       "native_price": 8967.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1343.37,
-      "previous_usd_per_ton": 1344.19,
+      "usd_per_ton": 1345.61,
+      "previous_usd_per_ton": 1343.37,
       "price_date": "2026-11-29",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
@@ -64,9 +64,9 @@
       "native_price": 10600.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1588.02,
-      "previous_usd_per_ton": 1326.65,
-      "price_date": "2026-11-28",
+      "usd_per_ton": 1590.66,
+      "previous_usd_per_ton": 1588.02,
+      "price_date": "2026-11-29",
       "delivery_period": "",
       "price_type": "Asia Supplier Market Indicator",
       "source_name": "ChemicalBook",
