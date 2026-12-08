@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T17:54:01+00:00",
+  "updated_at": "2026-12-08T17:27:26+00:00",
   "fx": {
-    "USD_EGP": 53.922479,
-    "USD_CNY": 6.674023
+    "USD_EGP": 54.000586,
+    "USD_CNY": 6.679703
   },
   "materials": [
     {
@@ -15,7 +15,7 @@
       "unit": "MT",
       "usd_per_ton": 880.0,
       "previous_usd_per_ton": 880.0,
-      "price_date": "2026-12-07",
+      "price_date": "2026-12-08",
       "delivery_period": "December 2026 arrival",
       "price_type": "Asia Contract Price",
       "source_name": "MEGlobal",
@@ -30,8 +30,8 @@
       "native_price": 7683.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1151.18,
-      "previous_usd_per_ton": 1151.22,
+      "usd_per_ton": 1150.2,
+      "previous_usd_per_ton": 1151.18,
       "price_date": "2026-12-07",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
@@ -47,8 +47,8 @@
       "native_price": 8967.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1343.57,
-      "previous_usd_per_ton": 1341.18,
+      "usd_per_ton": 1342.42,
+      "previous_usd_per_ton": 1343.57,
       "price_date": "2026-12-07",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
@@ -61,17 +61,17 @@
       "name": "Polyethylene Glycol 400",
       "market": "Asia - China",
       "basis": "China PEG400 supplier-market median",
-      "native_price": 10600.0,
+      "native_price": 8850.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1588.25,
-      "previous_usd_per_ton": 1585.42,
-      "price_date": "2026-12-06",
+      "usd_per_ton": 1324.91,
+      "previous_usd_per_ton": 1588.25,
+      "price_date": "2026-12-07",
       "delivery_period": "",
       "price_type": "Asia Supplier Market Indicator",
       "source_name": "ChemicalBook",
       "source_url": "https://m.chemicalbook.com/priceindex_cb6145866.htm",
-      "note": "وسيط 1 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
+      "note": "وسيط 2 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
     }
   ]
 }
