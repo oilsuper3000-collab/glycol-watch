@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T21:16:50+00:00",
+  "updated_at": "2026-12-13T20:37:28+00:00",
   "fx": {
-    "USD_EGP": 54.239745,
-    "USD_CNY": 6.692041
+    "USD_EGP": 54.242194,
+    "USD_CNY": 6.6956
   },
   "materials": [
     {
@@ -15,7 +15,7 @@
       "unit": "MT",
       "usd_per_ton": 880.0,
       "previous_usd_per_ton": 880.0,
-      "price_date": "2026-12-12",
+      "price_date": "2026-12-13",
       "delivery_period": "December 2026 arrival",
       "price_type": "Asia Contract Price",
       "source_name": "MEGlobal",
@@ -30,9 +30,9 @@
       "native_price": 7557.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1129.25,
-      "previous_usd_per_ton": 1129.89,
-      "price_date": "2026-12-12",
+      "usd_per_ton": 1128.65,
+      "previous_usd_per_ton": 1129.25,
+      "price_date": "2026-12-13",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
       "source_name": "GuideChem / GuideTrends",
@@ -47,9 +47,9 @@
       "native_price": 8967.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1339.95,
-      "previous_usd_per_ton": 1340.71,
-      "price_date": "2026-12-12",
+      "usd_per_ton": 1339.24,
+      "previous_usd_per_ton": 1339.95,
+      "price_date": "2026-12-13",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
       "source_name": "GuideChem / GuideTrends",
@@ -61,17 +61,17 @@
       "name": "Polyethylene Glycol 400",
       "market": "Asia - China",
       "basis": "China PEG400 supplier-market median",
-      "native_price": 9225.0,
+      "native_price": 10600.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1378.5,
-      "previous_usd_per_ton": 1323.22,
-      "price_date": "2026-12-12",
+      "usd_per_ton": 1583.13,
+      "previous_usd_per_ton": 1378.5,
+      "price_date": "2026-12-13",
       "delivery_period": "",
       "price_type": "Asia Supplier Market Indicator",
       "source_name": "ChemicalBook",
       "source_url": "https://m.chemicalbook.com/priceindex_cb6145866.htm",
-      "note": "وسيط 2 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
+      "note": "وسيط 1 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
     }
   ]
 }
