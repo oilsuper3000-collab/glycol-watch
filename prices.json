@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T11:14:12+00:00",
+  "updated_at": "2026-12-20T11:23:46+00:00",
   "fx": {
-    "USD_EGP": 54.145128,
-    "USD_CNY": 6.71033
+    "USD_EGP": 54.146039,
+    "USD_CNY": 6.713517
   },
   "materials": [
     {
@@ -30,9 +30,9 @@
       "native_price": 7317.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1090.41,
-      "previous_usd_per_ton": 1089.97,
-      "price_date": "2026-12-19",
+      "usd_per_ton": 1089.89,
+      "previous_usd_per_ton": 1090.41,
+      "price_date": "2026-12-20",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
       "source_name": "GuideChem / GuideTrends",
@@ -47,9 +47,9 @@
       "native_price": 8967.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1336.3,
-      "previous_usd_per_ton": 1335.76,
-      "price_date": "2026-12-19",
+      "usd_per_ton": 1335.66,
+      "previous_usd_per_ton": 1336.3,
+      "price_date": "2026-12-20",
       "delivery_period": "",
       "price_type": "Asia Market Indication",
       "source_name": "GuideChem / GuideTrends",
@@ -59,19 +59,19 @@
     {
       "id": "PEG400",
       "name": "Polyethylene Glycol 400",
-      "market": "Asia - China",
-      "basis": "China PEG400 supplier-market median",
-      "native_price": 8850.0,
+      "market": "Asia - East China",
+      "basis": "East China PEG400 market range 8500-8800 CNY/ton",
+      "native_price": 8650.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1318.86,
-      "previous_usd_per_ton": 1318.33,
-      "price_date": "2026-12-18",
+      "usd_per_ton": 1288.45,
+      "previous_usd_per_ton": 1318.86,
+      "price_date": "2026-12-20",
       "delivery_period": "",
-      "price_type": "Asia Supplier Market Indicator",
-      "source_name": "ChemicalBook",
-      "source_url": "https://m.chemicalbook.com/priceindex_cb6145866.htm",
-      "note": "وسيط 2 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
+      "price_type": "Asia Market Reference",
+      "source_name": "MySteel / Longzhong market report",
+      "source_url": "https://www.mysteel.com/hot/1654547.html",
+      "note": "مرجع سوق شرق الصين PEG400: 8500-8800 يوان/طن. السعر المعروض بالدولار مبني على منتصف النطاق 8650 يوان/طن. PEG400 لا يملك Benchmark آسيوي موحد مثل MEG."
     }
   ]
 }
