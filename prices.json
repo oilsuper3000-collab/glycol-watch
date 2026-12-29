@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T15:07:42+00:00",
+  "updated_at": "2026-12-29T14:14:46+00:00",
   "fx": {
-    "USD_EGP": 53.881528,
-    "USD_CNY": 6.685703
+    "USD_EGP": 53.881803,
+    "USD_CNY": 6.691605
   },
   "materials": [
     {
@@ -61,17 +61,17 @@
       "name": "Polyethylene Glycol 400",
       "market": "Asia - China",
       "basis": "China PEG400 supplier-market median",
-      "native_price": 10600.0,
+      "native_price": 8850.0,
       "native_currency": "CNY",
       "unit": "MT",
-      "usd_per_ton": 1585.47,
-      "previous_usd_per_ton": 1584.38,
-      "price_date": "2026-12-27",
+      "usd_per_ton": 1322.55,
+      "previous_usd_per_ton": 1585.47,
+      "price_date": "2026-12-28",
       "delivery_period": "",
       "price_type": "Asia Supplier Market Indicator",
       "source_name": "ChemicalBook",
       "source_url": "https://m.chemicalbook.com/priceindex_cb6145866.htm",
-      "note": "وسيط 1 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
+      "note": "وسيط 2 عروض PEG400 في أحدث يوم. يُستخدم كمؤشر سوق آسيوي بديل عند تعذر تقرير شرق الصين."
     }
   ]
 }
